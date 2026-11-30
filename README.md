@@ -16,8 +16,6 @@
 
 A curious mind with a passion for technology and a love for solving problems. It began with a simple itch: *how do things actually work behind the screen?* That question pulled me into code, and code pulled me into building: dashboards that bring live data to life, backends that quietly do the heavy lifting, and AI tools that read, reason and answer.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:9CA3AF&height=2&section=header&animation=twinkling" width="100%" alt="" />
-
 ## `What I build with`
 
 **Languages**<br>
@@ -32,19 +30,13 @@ A curious mind with a passion for technology and a love for solving problems. It
 **Design & tools**<br>
 <kbd>Figma</kbd> <kbd>Git</kbd> <kbd>VS Code</kbd>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,100:1F2937&height=2&section=header&animation=twinkling" width="100%" alt="" />
-
 ## `Currently exploring`
 
 LLMs and RAG: teaching machines to find the right answer.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:9CA3AF&height=2&section=header&animation=twinkling" width="100%" alt="" />
-
 ## `Learning`
 
 Growing through projects, experiments, and every bug I meet along the way.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9CA3AF,100:1F2937&height=2&section=header&animation=twinkling" width="100%" alt="" />
 
 ## `Let's connect`
 
